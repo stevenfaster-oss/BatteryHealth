@@ -29,18 +29,18 @@ No installation. No dependencies. Nothing is sent over the internet.
 
 ### Run online (one command)
 
-Replace `YOUR_USERNAME` and `YOUR_REPO` with the real names.
+Replace `stevenfaster-oss` and `[Battery Health](https://github.com/stevenfaster-oss/BatteryHealth)` with the real names.
 
 **PowerShell**
 
 ```powershell
-irm https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/BatteryHealth.bat -OutFile "$env:TEMP\BatteryHealth.bat"; & "$env:TEMP\BatteryHealth.bat"
+irm https://github.com/stevenfaster-oss/BatteryHealth/batteryreport.bat -OutFile "$env:TEMP\BatteryHealth.bat"; & "$env:TEMP\BatteryHealth.bat"
 ```
 
 **Command Prompt (cmd)**
 
 ```bat
-curl -sL -o "%TEMP%\BatteryHealth.bat" https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_REPO/main/BatteryHealth.bat && "%TEMP%\BatteryHealth.bat"
+curl -sL -o "%TEMP%\BatteryHealth.bat" https://github.com/stevenfaster-oss/BatteryHealth/batteryreport.bat && "%TEMP%\BatteryHealth.bat"
 ```
 
 > The script has to be saved as a file first. It reads its own embedded PowerShell code, so it cannot be piped straight into a shell.
